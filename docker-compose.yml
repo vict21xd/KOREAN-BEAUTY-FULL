@@ -78,7 +78,7 @@ services:
   categoria-service:
     build: ./categoria-service
     ports:
-      - "7070:7070"
+      - "9096:9096"
     depends_on:
       - mysql
     networks:
@@ -87,7 +87,7 @@ services:
   api-gateway:
     build: ./api-gateway
     ports:
-      - "8080:8080"
+      - "7070:7070"
     depends_on:
       - auth-service
       - cliente-service
