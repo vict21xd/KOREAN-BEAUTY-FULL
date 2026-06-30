@@ -16,8 +16,7 @@ import java.util.Optional;
 
 @ExtendWith(MockitoExtension.class)
 class ProductoServiceTest {
-
-    @Mock
+   @Mock
     private ProductoRepository repository;
 
     @InjectMocks
