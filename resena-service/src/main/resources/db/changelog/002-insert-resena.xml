@@ -7,7 +7,7 @@
         http://www.liquibase.org/xml/ns/dbchangelog
         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
 
-    <changeSet id="6" author="resena-service">
+    <changeSet id="8" author="resena-service">
 
         <insert tableName="resena">
             <column name="cliente_id" valueNumeric="1"/>

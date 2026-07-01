@@ -7,7 +7,7 @@
         http://www.liquibase.org/xml/ns/dbchangelog
         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
-    <changeSet id="2-insert-inventario" author="dev">
+    <changeSet id="4-insert-inventario" author="dev">
 
         <insert tableName="inventario">
             <column name="id_producto" valueNumeric="1"/>

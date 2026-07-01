@@ -7,7 +7,7 @@
         http://www.liquibase.org/xml/ns/dbchangelog
         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
-    <changeSet id="1-create-inventario" author="dev">
+    <changeSet id="5-create-inventario" author="dev">
 
         <createTable tableName="inventario">
 

@@ -7,7 +7,7 @@
         http://www.liquibase.org/xml/ns/dbchangelog
         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
 
-    <changeSet id="1" author="categoria-service">
+    <changeSet id="2" author="categoria-service">
 
         <createTable tableName="categoria">
 

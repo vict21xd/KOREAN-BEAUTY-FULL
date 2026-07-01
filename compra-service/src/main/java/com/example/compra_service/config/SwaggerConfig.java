@@ -12,7 +12,7 @@ import io.swagger.v3.oas.annotations.security.SecurityScheme;
 @Configuration
 @OpenAPIDefinition(
     info = @Info(
-        title = "Cliente Service API",
+        title = "Compra Service API",
         version = "1.0",
         description = "Microservicio de compras"
     ),
